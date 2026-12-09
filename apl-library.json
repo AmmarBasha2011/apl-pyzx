@@ -1,20 +1,20 @@
 {
-  "name": "pyzx",
-  "package": "pyzx",
-  "version": "1.0.0",
-  "title": "مكتبة pyzx — مكتبة pyzx للغة APL للغة APL",
-  "description": "مكتبة pyzx للغة APL. كلمات عربية للغة APL تلف حزمة pyzx.",
-  "entry": "pyzx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyzx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyzx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyzx"
+ "name": "pyzx",
+ "package": "pyzx",
+ "version": "1.0.0",
+ "title": "مكتبة pyzx للغة APL",
+ "description": "مكتبة pyzx للغة APL. كلمات عربية للغة APL تلف حزمة pyzx.",
+ "entry": "pyzx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyzx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyzx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyzx"
 }
