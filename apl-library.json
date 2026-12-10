@@ -3,7 +3,7 @@
  "package": "pyzx",
  "version": "1.0.0",
  "title": "مكتبة pyzx للغة APL",
- "description": "مكتبة pyzx للغة APL. كلمات عربية للغة APL تلف حزمة pyzx.",
+ "description": "تحسين دوائر الكم بحساب ZX بأسماء عربية: البوّابات والتمثيل الرسومي.",
  "entry": "pyzx_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
